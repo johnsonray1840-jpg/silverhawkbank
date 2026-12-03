@@ -33,9 +33,9 @@ services:
       NODE_ENV: production
       PORT: 3000
       DATABASE_URL: mysql://${MYSQL_USER:-silverhawk_admin}:${MYSQL_PASSWORD:-silverhawkpass}@mysql:3306/${MYSQL_DATABASE:-silverhawk_db}
-      JWT_SECRET: super-secret-jwt-key-change-in-production-silverhawk-banking-2026
-      JWT_REFRESH_SECRET: super-secret-refresh-jwt-key-change-in-production-silverhawk-banking-2026
-      ENCRYPTION_KEY: 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+      JWT_SECRET: ${JWT_SECRET:-change-me-in-production-jwt-secret}
+      JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET:-change-me-in-production-refresh-secret}
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY:-0000000000000000000000000000000000000000000000000000000000000000}
     ports:
       - '3000:3000'
     depends_on:

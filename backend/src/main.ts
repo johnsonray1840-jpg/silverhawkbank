@@ -82,6 +82,10 @@ async function bootstrap() {
 
   // Serve static frontend assets (index.html, dashboard.html, admin.html, temp/, images/, etc.)
   const possibleRoots = [
+    path.resolve(__dirname, '../../../frontend'),
+    path.resolve(__dirname, '../../frontend'),
+    path.resolve(process.cwd(), '../frontend'),
+    path.resolve(process.cwd(), 'frontend'),
     path.resolve(__dirname, '../../../'),
     path.resolve(__dirname, '../../'),
     path.resolve(process.cwd(), '../'),

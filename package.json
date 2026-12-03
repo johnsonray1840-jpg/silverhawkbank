@@ -1,0 +1,22 @@
+{
+  "name": "silverhawk-digital-banking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Silverhawk Digital Banking Platform — Full-Stack Institutional & Retail Banking Core (NestJS, Prisma, MySQL, WebSockets)",
+  "scripts": {
+    "install:all": "npm --prefix backend install",
+    "dev": "npm --prefix backend run start:dev",
+    "build": "npm --prefix backend run build",
+    "start": "npm --prefix backend run start:prod",
+    "typecheck": "npm --prefix backend run typecheck",
+    "test": "npm --prefix backend run test",
+    "db:generate": "npm --prefix backend run prisma:generate",
+    "db:push": "npm --prefix backend run prisma:push",
+    "db:migrate": "npm --prefix backend run prisma:migrate",
+    "db:seed": "npm --prefix backend run prisma:seed",
+    "db:studio": "npm --prefix backend run prisma:studio"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

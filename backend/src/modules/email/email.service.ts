@@ -204,7 +204,7 @@ export class EmailService {
       <body>
         <div class="container">
           <div class="header">
-            <img src="https://raw.githubusercontent.com/johnsonray1840-jpg/silverhawkbank/main/storage/app/public/photos/silverhawk_logo_dark.png" alt="Silverhawk Bank" class="header-logo-img" width="220" />
+            <img src="https://raw.githubusercontent.com/johnsonray1840-jpg/silverhawkbank/main/frontend/storage/app/public/photos/silverhawk_logo_dark.png" alt="Silverhawk Bank" class="header-logo-img" width="220" />
             <h1>Silverhawk Digital Federal Trust</h1>
             <p>Institutional Clearing &amp; Real-Time Settlement System</p>
           </div>
