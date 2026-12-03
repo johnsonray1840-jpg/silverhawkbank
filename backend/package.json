@@ -2,7 +2,7 @@
   "name": "silverhawk-banking-backend",
   "version": "1.0.0",
   "description": "Silverhawk Digital Banking Platform - Production Backend API (NestJS + Prisma + MySQL)",
-  "author": "Silverhawk Engineering",
+  "author": "Praise Godswill",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {

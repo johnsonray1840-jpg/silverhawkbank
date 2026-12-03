@@ -1,6 +1,7 @@
 {
   "name": "silverhawk-digital-banking",
   "version": "1.0.0",
+  "author": "Praise Godswill",
   "private": true,
   "description": "Silverhawk Digital Banking Platform — Full-Stack Institutional & Retail Banking Core (NestJS, Prisma, MySQL, WebSockets)",
   "scripts": {
